@@ -114,7 +114,7 @@
   </thead>
   <tbody>
     <tr>
-      <td width="33%" valign="top"><img src="docs/mobile-reading.png" width="100%" alt="浅色长屏手机版，显示文章正文和章节导航。"></td>
+      <td width="33%" valign="top"><img src="docs/mobile-reading-light.png" width="100%" alt="浅色长屏手机版，显示文章正文和章节导航。"></td>
       <td width="33%" valign="top"><img src="docs/mobile-directory.png" width="100%" alt="同尺寸深色长屏手机版，显示文档列表和筛选入口。"></td>
       <td width="33%" valign="top"><img src="docs/mobile-glossary.png" width="100%" alt="同尺寸深色长屏手机版，显示 Function calling 的查询结果。"></td>
     </tr>

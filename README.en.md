@@ -112,7 +112,7 @@ All three examples use the same **390 × 844 CSS-pixel portrait viewport**. Open
   </thead>
   <tbody>
     <tr>
-      <td width="33%" valign="top"><img src="docs/mobile-reading.png" width="100%" alt="Light phone view of the developer quickstart and its article navigation."></td>
+      <td width="33%" valign="top"><img src="docs/mobile-reading-light.png" width="100%" alt="Light phone view of the developer quickstart and its article navigation."></td>
       <td width="33%" valign="top"><img src="docs/mobile-directory.png" width="100%" alt="Identically sized dark phone view of the API guide catalog and its filter controls."></td>
       <td width="33%" valign="top"><img src="docs/mobile-glossary.png" width="100%" alt="Identically sized dark phone view of glossary results for Function calling."></td>
     </tr>
