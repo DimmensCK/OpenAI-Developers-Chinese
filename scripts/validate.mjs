@@ -91,3 +91,36 @@ for (const [path, text] of documents) {
 
 console.log('PASS: ' + Object.keys(sha256s).length + ' reader checksums, ' + documents.size + ' Markdown files, ' + localLinks + ' local links and assets.');
 console.log('Scope: source repository only. The Windows release archive and its learning corpus are separate assets.');
+
+
+const portraitFiles = ['mobile-reading.png', 'mobile-directory.png', 'mobile-glossary.png'];
+const desktopFiles = ['desktop-docs.png', 'desktop-search.png', 'desktop-reading.png',
+  'desktop-source.png', 'desktop-glossary.png', 'desktop-progress.png', 'desktop-home-light.png'];
+
+function pngSize(name) {
+  const file = readFileSync(resolve(root, 'docs', name));
+  assert(file.length >= 24 && file.subarray(0, 8).equals(Buffer.from('89504e470d0a1a0a', 'hex'))
+    && file.toString('ascii', 12, 16) === 'IHDR', 'Expected a PNG image at docs/' + name);
+  return [file.readUInt32BE(16), file.readUInt32BE(20)];
+}
+
+const [phoneWidth, phoneHeight] = pngSize(portraitFiles[0]);
+assert(phoneHeight >= 2 * phoneWidth, 'The mobile gallery must use tall portrait captures.');
+for (const file of portraitFiles) {
+  assert.deepEqual(pngSize(file), [phoneWidth, phoneHeight], 'Mismatched mobile gallery capture: ' + file);
+}
+
+for (const file of desktopFiles) {
+  const [width, height] = pngSize(file);
+  assert(width >= 900 && width > height, 'Expected a wide desktop capture at docs/' + file);
+}
+
+for (const entry of ['README.md', 'README.en.md']) {
+  const guide = documents.get(resolve(root, entry));
+  for (const file of [...portraitFiles, ...desktopFiles]) {
+    assert(guide.includes('docs/' + file), entry + ' is missing the screenshot docs/' + file);
+  }
+}
+console.log('PASS: ' + desktopFiles.length + ' landscape UI captures and ' + portraitFiles.length
+  + ' matching ' + phoneWidth + '×' + phoneHeight + ' portrait UI captures in both guides.');
+
