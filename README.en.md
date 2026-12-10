@@ -14,7 +14,7 @@
   <a href="#keep-a-copy-on-your-computer-in-three-steps">Get started</a>
 </p>
 
-This independent study library has **1,744 readable Chinese documents** and **1,262 glossary entries** from OpenAI Developers. It covers API guides and reference, models, tool calling, agents, Codex, and developer tutorials. If you're new to the OpenAI API, follow the quickstart to send your first request. If you're working on a project, search for the parameter or error message in front of you.
+This independent study library has **1,744 readable Chinese documents** from OpenAI Developers and **1,262 glossary entries**. It covers API guides and reference, models, tool calling, agents, Codex, and developer tutorials. If you're new to the OpenAI API, follow the quickstart to send your first request. If you're working on a project, search for the parameter or error message in front of you.
 
 <p align="center">
   <a href="https://developers-chinese.dimmensck.chatgpt.site/"><img src="docs/desktop-home-compact.png" width="100%" alt="The V8.2 dark desktop home page with article and glossary counts and links for reading, terminology, and progress. Select the image to open the hosted library."></a>
