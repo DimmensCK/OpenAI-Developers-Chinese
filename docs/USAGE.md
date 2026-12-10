@@ -6,7 +6,7 @@
 
 ### 在线阅读
 
-[打开 Developers 中文学习文档](https://developers-chinese.dimmensck.chatgpt.site/)。电脑和手机都可以浏览目录、文章和词汇表。顶部搜索默认先查标题与目录。只记得正文片段时，勾选「搜索正文」再点搜索。手机打开长文后，可以用「本页目录与词汇」跳到对应章节。
+[打开 Developers 中文学习文档](https://developers-chinese.dimmensck.chatgpt.site/)。电脑和手机都可以浏览目录、文章和词汇表。顶部搜索默认先查标题、目录路径与简介。只记得正文片段时，勾选「搜索正文」再点搜索。手机打开长文后，可以用「本页目录与词汇」跳到对应章节。
 
 ### Windows 离线阅读
 
@@ -20,7 +20,7 @@ GitHub 自动生成的 **Source code (zip)** 用于下载阅读器源码和项�
 
 ### 阅读记录和迁移
 
-读完文章可标记「已读」，首页的「最近阅读」可以重新打开近期文章。阅读记录和显示偏好保存在当前浏览器和地址。换浏览器、设备、端口，或在线版和离线版切换时，先在原入口的「阅读进度」导出 JSON，再在目标入口导入。
+读完文章可标记「已读」，首页的「最近阅读」可以重新打开近期文章。阅读记录和显示偏好保存在当前浏览器和站点地址。最近阅读会重新打开文章。切换浏览器配置、清除站点数据或使用无痕模式，会影响记录能否保留。换浏览器、设备、端口，或在线版和离线版切换时，先在原入口的「阅读进度」导出 JSON，再在目标入口导入。
 
 ### 导出静态网页
 
@@ -35,7 +35,7 @@ powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File '.\网站文件\
 
 ### Read online
 
-[Open the Developers Chinese reader](https://developers-chinese.dimmensck.chatgpt.site/). The directory, articles, and glossary work in desktop and mobile browsers. Search starts with titles and directory entries. To find a phrase from an article, select 「搜索正文」 (Search full text), then start the search. On mobile, 「本页目录与词汇」 opens the table of contents and glossary for the current article.
+[Open the Developers Chinese reader](https://developers-chinese.dimmensck.chatgpt.site/). The directory, articles, and glossary work in desktop and mobile browsers. Search starts with titles, directory paths, and summaries. To find a phrase from an article, select 「搜索正文」 (Search full text), then start the search. On mobile, 「本页目录与词汇」 opens the table of contents and glossary for the current article.
 
 ### Read offline on Windows
 
@@ -49,7 +49,7 @@ Saved articles, navigation, the glossary, full-text search, and reading progress
 
 ### Reading progress and migration
 
-Mark articles as read and reopen recent articles from the home page. Reading progress and display preferences are stored in the current browser at the current address. To switch between the web and download editions or move to another browser, device, or port, export a JSON backup from 「阅读进度」 (Reading progress) and import it at the destination.
+Mark articles as read and reopen recent articles from the home page. Reading progress and display preferences are stored by browser profile and site address. Recent reading reopens the article. Private browsing or clearing site data can remove saved progress. To switch between the web and download editions or move to another browser, device, or port, export a JSON backup from 「阅读进度」 (Reading progress) and import it at the destination.
 
 ### Export a static website
 
