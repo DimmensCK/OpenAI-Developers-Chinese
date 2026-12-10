@@ -30,9 +30,11 @@
 
 <a id="features"></a>
 
+[![仓库文件检查](https://github.com/DimmensCK/OpenAI-Developers-Chinese/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/DimmensCK/OpenAI-Developers-Chinese/actions/workflows/validate.yml)
+
 ## 功能图解
 
-以下为 V8.2 界面的实际截图。前七节用桌面视图展示具体操作。移动阅读一节单列三张同尺寸深色长屏截图。阅读记录图中的已读项目来自操作演示。[截图说明](docs/SCREENSHOTS.md)
+以下为 V8.2 界面的实际截图。前七节用桌面视图展示具体操作。移动阅读一节单列三张同尺寸长屏截图，展示浅色与深色两种界面。阅读记录图中的已读项目来自操作演示。[截图说明](docs/SCREENSHOTS.md)
 
 ### 01 · 按主题找文档，再缩小范围
 
@@ -48,7 +50,7 @@
 
 点击顶栏的搜索按钮，或者按 Ctrl+K（Mac 为 ⌘K）。搜索先查标题、目录路径和简介，可以输入中文关键词或英文技术名称。知道要找哪篇时，从标题结果进入最快。只记得段落中的一句话时，勾选「搜索正文」，再点击「搜索正文」按钮。在线版会在这一刻按需载入正文索引。
 
-图中用「工具调用」启动正文检索，结果展示文档标题、分组和正文预览。打开文档后，要在当前页面逐处定位，可用浏览器的 Ctrl+F 或 ⌘F。术语释义有独立的「词汇表」入口，可同时查英文名称和中文解释。
+图中用「工具调用」启动正文检索，结果展示文档标题、分组和正文预览。打开文档后，可按 Ctrl+F 或 ⌘F 在已显示的正文里定位；折叠的章节需要先展开。术语释义有独立的「词汇表」入口，可同时查英文名称和中文解释。
 
 <p align="center"><img src="docs/desktop-search.png" width="900" alt="深色桌面宽屏搜索界面，展示搜索输入、正文搜索选项、结果标题和正文预览。"></p>
 
@@ -86,7 +88,7 @@
 
 在文章顶部点击「标为已读」，也可以从目录列表快速切换已读状态。打开文章后，首页和「阅读进度」会显示最近访问的文档。想复习时，可以在目录筛出已读页面，或从最近阅读重新打开。
 
-阅读进度和偏好按浏览器与站点地址保存在本地。换浏览器、换设备、换端口，或在网页版与离线版之间切换时，先导出 JSON，再到另一端导入。首页可接回最近读过的文档；需要恢复到文章的某一节时，可另存该章节链接。清理浏览器数据前，记得备份。
+阅读进度和偏好按浏览器与站点地址保存在本地。换浏览器、换设备、换端口，或在网页版与离线版之间切换时，先导出 JSON，再到另一端导入；有效的已读与最近阅读记录会合并。首页可接回最近读过的文档；需要恢复到文章的某一节时，可另存该章节链接。清理浏览器数据前记得备份。无痕窗口关闭后可能丢失记录。
 
 <p align="center"><img src="docs/desktop-progress.png" width="900" alt="深色桌面阅读进度页，显示已读数量、最近阅读以及导出和导入控制。"></p>
 
@@ -96,7 +98,7 @@
 
 顶栏可以在深色和浅色之间快速切换。打开「阅读设置」还可跟随系统主题，并在舒适与紧凑两种阅读密度间选择。在白天、暗环境和小窗口之间切换时，可以使用同一份资料和阅读记录。
 
-下图是浅色桌面首页。上面的主要功能截图和下面三张长屏手机图使用深色主题，便于前后对照。
+下图是浅色桌面首页，可与页首的深色首页对照。下一节也展示了两种主题在手机上的效果。
 
 <p align="center"><img src="docs/desktop-home-light.png" width="900" alt="与页首深色界面对照的 V8.2 浅色桌面首页。"></p>
 
@@ -104,7 +106,7 @@
 
 手机直接打开网页版，正文按窄屏排版。长文里的「文档目录」和「本页目录与词汇」可直接打开导航；从目录选择章节后即可继续阅读。宽表和代码保留横向滚动，手机端仍可使用标题检索、正文搜索与已读标记。
 
-三张截图均取自 **390 × 844 CSS 像素**的同一长屏手机浏览器视口，并使用同一深色主题。从左到右分别是**阅读文章、查找文档、查询术语**。移动设备可优先用在线站点，完整离线启动包适用于 Windows。
+三张截图均取自 **390 × 844 CSS 像素**的同一长屏手机浏览器视口，每张都可点击查看原图。从左到右分别展示**浅色文章正文、深色文档目录、深色词汇表**。移动设备可优先用在线站点，完整离线启动包适用于 Windows。
 
 <table>
   <thead>
@@ -112,7 +114,7 @@
   </thead>
   <tbody>
     <tr>
-      <td width="33%" valign="top"><img src="docs/mobile-reading.png" width="100%" alt="深色长屏手机版，显示文章正文和章节导航。"></td>
+      <td width="33%" valign="top"><img src="docs/mobile-reading.png" width="100%" alt="浅色长屏手机版，显示文章正文和章节导航。"></td>
       <td width="33%" valign="top"><img src="docs/mobile-directory.png" width="100%" alt="同尺寸深色长屏手机版，显示文档列表和筛选入口。"></td>
       <td width="33%" valign="top"><img src="docs/mobile-glossary.png" width="100%" alt="同尺寸深色长屏手机版，显示 Function calling 的查询结果。"></td>
     </tr>
@@ -217,6 +219,6 @@ GitHub 自动生成的 Source code (zip) 和 Source code (tar.gz) 提供源码�
 
 发现错译、失效来源或阅读器问题，欢迎 [提交 Issue](https://github.com/DimmensCK/OpenAI-Developers-Chinese/issues)。文档问题请附标题、官方链接和具体段落；界面问题请写明设备、浏览器、访问的地址和复现步骤。附截图时请遮住密钥和私人数据。[贡献指南](CONTRIBUTING.md)
 
-源码提交前可以运行 <code>node scripts/validate.mjs</code>。仓库自动检查会核对阅读器文件、文档内链接和图片。想核对完整下载件，可使用发布页随附的 SHA-256 文件。[查看自动检查](https://github.com/DimmensCK/OpenAI-Developers-Chinese/actions/workflows/validate.yml)
+维护源码时，可用 Node.js 22 运行 <code>node scripts/validate.mjs</code>。仓库自动检查会核对阅读器文件、文档内链接和图片。想核对完整下载件，可使用发布页随附的 SHA-256 文件。[查看自动检查](https://github.com/DimmensCK/OpenAI-Developers-Chinese/actions/workflows/validate.yml)
 
 感谢 [OpenAI Developers](https://developers.openai.com/) 提供原始开发者文档与示例。本库由 [DimmensCK](https://github.com/DimmensCK) 整理，项目、译文与 OpenAI 无隶属或官方背书关系。文档、示例、媒体、产品名和商标权利归各自权利人。有关署名、上游权利或内容更正的方式见[来源与内容权利](docs/SOURCES.md)。

@@ -28,9 +28,11 @@ Unofficial Chinese translations · **December 2, 2026** source snapshot · Hoste
 
 > Translation and glossary work were AI-assisted. Independent human review of the full collection is still incomplete. Code, parameter names, and model IDs are preserved. For pricing, permissions, and current API behavior, follow the official source link at the top of each article. [Sources and rights](docs/SOURCES.md#english)
 
+[![Repository file checks](https://github.com/DimmensCK/OpenAI-Developers-Chinese/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/DimmensCK/OpenAI-Developers-Chinese/actions/workflows/validate.yml)
+
 ## Features
 
-The images show the actual V8.2 interface. The first seven sections illustrate the desktop workflow. The mobile section uses three equal-size, dark-mode portrait captures. Read marks in the progress screenshot were created to demonstrate the feature. [About the screenshots](docs/SCREENSHOTS.md)
+The images show the actual V8.2 interface. The first seven sections illustrate the desktop workflow. The mobile section uses three equal-size portrait captures to show both themes. Read marks in the progress screenshot were created to demonstrate the feature. [About the screenshots](docs/SCREENSHOTS.md)
 
 ### 01 · Browse a topic, then narrow the list
 
@@ -46,7 +48,7 @@ Use the reading-status filter to review read or unread documents or inspect entr
 
 Select the search button in the header or press Ctrl+K (⌘K on Mac). The first pass checks titles, catalog paths, and summaries, with support for Chinese keywords and English technical names. It is an efficient way to find a page when you know its general subject.
 
-To find words in an article, select 「搜索正文」 (Search full text) and press the button with the same label. The hosted reader loads its body index on demand. The screenshot shows a search for tool calling and the resulting document matches. Once you open a result, the browser's Ctrl+F or ⌘F can locate individual instances on that page. Use the glossary's own search field for definitions.
+To find words in an article, select 「搜索正文」 (Search full text) and press the button with the same label. The hosted reader loads its body index on demand. The screenshot shows a search for tool calling and the resulting document matches. Once you open a result, the browser's Ctrl+F or ⌘F searches the displayed text. Expand collapsed sections first. Use the glossary's own search field for definitions.
 
 <p align="center"><img src="docs/desktop-search.png" width="900" alt="A dark, wide desktop search panel with a tool-calling query, the full-text option enabled, and matching article results."></p>
 
@@ -84,7 +86,7 @@ Open a term for a fuller explanation and, where available, a usage example or re
 
 Mark an article as read from its header or toggle the status in the catalog. The home page and the progress page show recently opened documents, and the progress page also lists your read documents. To revisit a specific section, save its section link.
 
-Progress and preferences are stored locally in the current browser and site address. If you move to a different browser, device, or port, or switch between the hosted and offline readers, export a JSON backup from the original reader and import it in the new one. Export a backup before clearing browser data.
+Progress and preferences are stored locally in the current browser and site address. If you move to a different browser, device, or port, or switch between the hosted and offline readers, export a JSON backup from the original reader and import it in the new one. Import merges valid read and recent records. Back up before clearing browser data, and remember that private windows may discard records when closed.
 
 <p align="center"><img src="docs/desktop-progress.png" width="900" alt="The dark desktop progress page with a read count, recent articles, and export and import controls."></p>
 
@@ -94,7 +96,7 @@ Progress and preferences are stored locally in the current browser and site addr
 
 Switch between light and dark from the header. Open the reading settings to follow the system theme or choose comfortable or compact density. The same articles, glossary, and progress are available in either presentation.
 
-The screenshot below shows the light desktop home page for comparison. The main feature screenshots and all three phone captures use dark mode.
+Compare the light desktop home page below with the dark one at the top. The next section shows both themes on a phone.
 
 <p align="center"><img src="docs/desktop-home-light.png" width="900" alt="The same V8.2 desktop home page in light mode, for comparison with the dark hero screenshot."></p>
 
@@ -102,7 +104,7 @@ The screenshot below shows the light desktop home page for comparison. The main 
 
 Open the hosted reader in your phone browser. Text reflows for a narrow display, and long articles expose buttons for the document catalog and the current page's contents and related terms. Code and wide tables remain horizontally scrollable. Title search, full-text search, and read marks are available on phones.
 
-All three examples below use the same **390 × 844 CSS-pixel portrait viewport** and dark theme. From left to right, they show **reading an article, finding a document, and looking up a term**. The hosted reader works well as a phone entry point. For offline reading, use the complete Windows package on a computer.
+All three examples use the same **390 × 844 CSS-pixel portrait viewport**. Open any image to view it at full size. From left to right, they show **an article in light mode, the document catalog in dark mode, and the glossary in dark mode**. The hosted reader works well as a phone entry point. For offline reading, use the complete Windows package on a computer.
 
 <table>
   <thead>
@@ -110,7 +112,7 @@ All three examples below use the same **390 × 844 CSS-pixel portrait viewport**
   </thead>
   <tbody>
     <tr>
-      <td width="33%" valign="top"><img src="docs/mobile-reading.png" width="100%" alt="Dark phone view of the developer quickstart and its article navigation."></td>
+      <td width="33%" valign="top"><img src="docs/mobile-reading.png" width="100%" alt="Light phone view of the developer quickstart and its article navigation."></td>
       <td width="33%" valign="top"><img src="docs/mobile-directory.png" width="100%" alt="Identically sized dark phone view of the API guide catalog and its filter controls."></td>
       <td width="33%" valign="top"><img src="docs/mobile-glossary.png" width="100%" alt="Identically sized dark phone view of glossary results for Function calling."></td>
     </tr>
@@ -215,6 +217,6 @@ The export script comes with the full Windows package. Follow the [usage guide](
 
 [Open an issue](https://github.com/DimmensCK/OpenAI-Developers-Chinese/issues) for a translation error, broken source link, or reader problem. For an article correction, include the title, source URL, and relevant passage. For an interface issue, include the device, browser, reader address, and steps to reproduce it. Remove account information and secrets from screenshots. [Contribution guide](CONTRIBUTING.md)
 
-Run <code>node scripts/validate.mjs</code> for source repository checks. GitHub Actions checks reader files, repository links, and images. Use the SHA-256 checksum on the release page to verify the complete Windows download. [View repository checks](https://github.com/DimmensCK/OpenAI-Developers-Chinese/actions/workflows/validate.yml)
+Use Node.js 22 to run <code>node scripts/validate.mjs</code> for source repository checks. GitHub Actions checks reader files, repository links, and images. Use the SHA-256 checksum on the release page to verify the complete Windows download. [View repository checks](https://github.com/DimmensCK/OpenAI-Developers-Chinese/actions/workflows/validate.yml)
 
 Thanks to [OpenAI Developers](https://developers.openai.com/) for the upstream documentation and samples. [DimmensCK](https://github.com/DimmensCK) maintains this independent study project. The translations have no official OpenAI affiliation or endorsement. Upstream documents, examples, media, product names, and trademarks remain subject to their respective rights. See the [source and rights notes](docs/SOURCES.md#english) for attribution and content correction requests.
