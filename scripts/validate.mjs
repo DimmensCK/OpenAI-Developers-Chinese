@@ -93,7 +93,7 @@ console.log('PASS: ' + Object.keys(sha256s).length + ' reader checksums, ' + doc
 console.log('Scope: source repository only. The Windows release archive and its learning corpus are separate assets.');
 
 
-const portraitFiles = ['mobile-reading.png', 'mobile-directory.png', 'mobile-glossary.png'];
+const portraitFiles = ['mobile-reading-light.png', 'mobile-directory.png', 'mobile-glossary.png'];
 const desktopFiles = ['desktop-docs.png', 'desktop-search.png', 'desktop-reading.png',
   'desktop-source.png', 'desktop-glossary.png', 'desktop-progress.png', 'desktop-home-light.png'];
 
