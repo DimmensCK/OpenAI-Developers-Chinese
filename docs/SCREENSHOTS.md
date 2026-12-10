@@ -2,7 +2,7 @@
 
 ## 简体中文
 
-这里的截图均为 V8.2 阅读器真实画面。桌面功能图来自 1440×960 浏览器视口，部分只裁取与该功能有关的区域。浅色图只出现在主题对照。离线图来自本机运行的 V8.2。
+这里的截图均为 V8.2 阅读器真实画面。网页版桌面功能图来自 1440×960 浏览器视口，部分只裁取与该功能有关的区域。浅色图只出现在主题对照。离线图实拍本机运行的 V8.2，尺寸为 1280×720。
 
 | 功能 | 取图场景 |
 | --- | --- |
@@ -13,7 +13,7 @@
 
 ## English
 
-These are captures of the V8.2 reader. Desktop feature captures use a 1440×960 browser viewport, with some crops focused on the relevant controls. Light mode is shown in the theme comparison. The offline capture shows the locally running V8.2 reader.
+These are captures of the V8.2 reader. Hosted desktop captures use a 1440×960 browser viewport, with some crops focused on the relevant controls. Light mode is shown in the theme comparison. The 1280×720 offline capture shows the locally running V8.2 reader.
 
 The search capture shows a completed desktop full-text search for 「工具调用」 (tool calling). The mobile gallery shows an article, the document directory, and the glossary in three matching dark 390×844 CSS-pixel viewports at DPR 2, with 780×1688 pixels per image. Reading records are demonstration data.
 
